@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Sign In')}"></head>
+<body>
+<nav th:replace="~{fragments/layout :: navbar}"></nav>
+
+<main class="page-shell">
+    <div class="auth-layout">
+        <section class="auth-story">
+            <div class="pill pill-accent" style="margin-bottom: 1rem;">
+                Pune &amp; Sahyadri Field Guide
+            </div>
+            <h1>Know the crowd before you climb the fort.</h1>
+            <p>
+                Plan your weekend treks and city heritage visits with real-time traveler updates,
+                parking conditions, and quieter nearby alternatives.
+            </p>
+            <ul class="story-points">
+                <li>
+                    <span class="story-dot"></span>
+                    <span><strong>12 Pune &amp; Sahyadri landmarks</strong> from Shaniwar Wada to Sinhagad, Rajgad, and Shivneri.</span>
+                </li>
+                <li>
+                    <span class="story-dot"></span>
+                    <span><strong>3-hour live pulse</strong> with gate photos, parking status, and optional on-site GPS verification.</span>
+                </li>
+                <li>
+                    <span class="story-dot"></span>
+                    <span><strong>Smart detour picks</strong> whenever a destination turns High or Overcrowded.</span>
+                </li>
+            </ul>
+        </section>
+
+        <section class="panel panel-lg">
+            <div style="margin-bottom: 1.4rem;">
+                <h2 style="font-size: 1.65rem; margin-bottom: 0.35rem;">Welcome back</h2>
+                <p class="text-muted text-sm">
+                    Sign in to plan your visit, check crowd forecasts, and share live conditions.
+                </p>
+            </div>
+
+            <div th:if="${param.error}" class="notice notice-error" role="alert">
+                <div class="notice-body">Invalid email or password. Please try again.</div>
+            </div>
+            <div th:if="${param.logout}" class="notice notice-info" role="alert">
+                <div class="notice-body">You have been signed out safely.</div>
+            </div>
+            <div th:if="${successMessage}" class="notice notice-success" role="alert">
+                <div class="notice-body" th:text="${successMessage}"></div>
+            </div>
+
+            <form th:action="@{/login}" method="post" class="stack-md">
+                <div class="field">
+                    <label for="email" class="field-label">Email address</label>
+                    <input type="email" class="input" id="email" name="email"
+                           placeholder="you@pune.travel" required autofocus>
+                </div>
+
+                <div class="field">
+                    <label for="password" class="field-label">Password</label>
+                    <div class="password-wrap">
+                        <input type="password" class="input" id="password" name="password"
+                               placeholder="Enter your password" required>
+                        <button type="button" class="password-toggle" data-toggle-password="password">Show</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg btn-block">
+                    Sign in
+                </button>
+            </form>
+
+            <p class="text-sm text-muted" style="text-align:center; margin-top: 1.1rem;">
+                New traveler?
+                <a th:href="@{/register}" class="fw-semibold">Create a tourist account</a>
+            </p>
+
+            <div class="demo-box">
+                <div class="demo-label">Quick demo accounts</div>
+                <div class="row-wrap">
+                    <button type="button" class="btn btn-outline btn-sm"
+                            data-demo-email="tourist@pune.travel" data-demo-password="Tourist@123">
+                        Tourist (tourist@pune.travel)
+                    </button>
+                    <button type="button" class="btn btn-dark btn-sm"
+                            data-demo-email="admin@pune.travel" data-demo-password="Admin@123">
+                        Admin (admin@pune.travel)
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer th:replace="~{fragments/layout :: footer}"></footer>
+</body>
+</html>

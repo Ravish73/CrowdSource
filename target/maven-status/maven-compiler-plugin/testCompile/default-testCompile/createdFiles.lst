@@ -1,0 +1,3 @@
+com\pune\crowdprediction\controller\AppIntegrationTest.class
+com\pune\crowdprediction\service\PredictionServiceTest.class
+com\pune\crowdprediction\util\GeoUtilsTest.class
