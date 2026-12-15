@@ -329,9 +329,10 @@
                             </td>
                             <td th:text="${r.comment != null ? r.comment : '—'}">Comment</td>
                             <td>
-                                <a th:if="${r.photoUrl != null}" th:href="${r.photoUrl}" target="_blank" rel="noopener">
-                                    <img th:src="${r.photoUrl}" alt="Report Photo" class="admin-photo-thumb">
+                                <a th:if="${r.displayPhotoUrl != null}" th:href="${r.displayPhotoUrl}" target="_blank" rel="noopener">
+                                    <img th:src="${r.displayPhotoUrl}" alt="Report Photo" class="admin-photo-thumb">
                                 </a>
+                                <span th:if="${r.photoUrl != null and r.displayPhotoUrl == null}" class="text-muted text-xs">Unavailable (missing file)</span>
                                 <span th:if="${r.photoUrl == null}" class="text-muted text-xs">None</span>
                             </td>
                             <td class="is-right" style="white-space: nowrap;">

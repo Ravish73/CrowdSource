@@ -6,6 +6,7 @@ C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\conf
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\controller\AdminController.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\controller\AuthController.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\controller\PredictionController.java
+C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\controller\ReportPhotoController.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\controller\TripPlannerController.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\CrowdPredictionApplication.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\dto\AlternativePlaceDto.java
@@ -17,6 +18,7 @@ C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\dto\
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\dto\PredictionResult.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\dto\RegisterRequest.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\model\CrowdLevel.java
+C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\model\CrowdReportPhoto.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\model\HolidayCalendar.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\model\LiveCrowdReport.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\model\ParkingStatus.java
@@ -25,6 +27,7 @@ C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\mode
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\model\TimeSlot.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\model\TouristPlace.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\model\User.java
+C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\repository\CrowdReportPhotoRepository.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\repository\HolidayCalendarRepository.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\repository\LiveCrowdReportRepository.java
 C:\Users\nraje\Downloads\CrowdSource\src\main\java\com\pune\crowdprediction\repository\PlannedVisitRepository.java

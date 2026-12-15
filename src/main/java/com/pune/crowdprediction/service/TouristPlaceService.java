@@ -2,6 +2,7 @@ package com.pune.crowdprediction.service;
 
 import com.pune.crowdprediction.dto.PlaceForm;
 import com.pune.crowdprediction.model.TouristPlace;
+import com.pune.crowdprediction.repository.CrowdReportPhotoRepository;
 import com.pune.crowdprediction.repository.HolidayCalendarRepository;
 import com.pune.crowdprediction.repository.LiveCrowdReportRepository;
 import com.pune.crowdprediction.repository.PlannedVisitRepository;
@@ -24,15 +25,18 @@ public class TouristPlaceService {
 
     private final TouristPlaceRepository placeRepository;
     private final PlannedVisitRepository plannedVisitRepository;
+    private final CrowdReportPhotoRepository photoRepository;
     private final LiveCrowdReportRepository liveCrowdReportRepository;
     private final HolidayCalendarRepository holidayRepository;
 
     public TouristPlaceService(TouristPlaceRepository placeRepository,
                                PlannedVisitRepository plannedVisitRepository,
+                               CrowdReportPhotoRepository photoRepository,
                                LiveCrowdReportRepository liveCrowdReportRepository,
                                HolidayCalendarRepository holidayRepository) {
         this.placeRepository = placeRepository;
         this.plannedVisitRepository = plannedVisitRepository;
+        this.photoRepository = photoRepository;
         this.liveCrowdReportRepository = liveCrowdReportRepository;
         this.holidayRepository = holidayRepository;
     }
@@ -107,6 +111,7 @@ public class TouristPlaceService {
     @Transactional
     public void deletePlace(Long placeId) {
         plannedVisitRepository.deleteByPlace_PlaceId(placeId);
+        photoRepository.deleteByPlaceId(placeId);
         liveCrowdReportRepository.deleteByPlace_PlaceId(placeId);
         holidayRepository.deleteByPlace_PlaceId(placeId);
         placeRepository.deleteById(placeId);

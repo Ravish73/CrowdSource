@@ -51,6 +51,12 @@ public class LiveCrowdReport {
     @Column(name = "reported_at", nullable = false)
     private LocalDateTime reportedAt;
 
+    @Transient
+    private String resolvedPhotoUrl;
+
+    @Transient
+    private boolean photoResolved;
+
     @PrePersist
     protected void onCreate() {
         if (this.reportedAt == null) {
@@ -123,6 +129,15 @@ public class LiveCrowdReport {
 
     public void setPhotoUrl(String photoUrl) {
         this.photoUrl = photoUrl;
+    }
+
+    public String getDisplayPhotoUrl() {
+        return photoResolved ? resolvedPhotoUrl : photoUrl;
+    }
+
+    public void applyResolvedPhotoUrl(String resolvedPhotoUrl) {
+        this.resolvedPhotoUrl = resolvedPhotoUrl;
+        this.photoResolved = true;
     }
 
     public Boolean getIsVerifiedOnSite() {

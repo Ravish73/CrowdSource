@@ -6,9 +6,12 @@ com\pune\crowdprediction\config\DataSeeder.class
 com\pune\crowdprediction\config\CustomAuthSuccessHandler.class
 com\pune\crowdprediction\repository\UserRepository.class
 com\pune\crowdprediction\service\TouristPlaceService.class
+com\pune\crowdprediction\controller\ReportPhotoController.class
 com\pune\crowdprediction\controller\PredictionController.class
 com\pune\crowdprediction\model\CrowdLevel.class
+com\pune\crowdprediction\service\FileStorageService$ValidatedPhoto.class
 com\pune\crowdprediction\dto\LiveReportForm.class
+com\pune\crowdprediction\repository\CrowdReportPhotoRepository.class
 com\pune\crowdprediction\CrowdPredictionApplication.class
 com\pune\crowdprediction\service\CustomUserDetailsService.class
 com\pune\crowdprediction\model\HolidayCalendar.class
@@ -19,6 +22,7 @@ com\pune\crowdprediction\model\ParkingStatus.class
 com\pune\crowdprediction\dto\PlanVisitForm.class
 com\pune\crowdprediction\service\LiveCrowdService.class
 com\pune\crowdprediction\service\UserService.class
+com\pune\crowdprediction\model\CrowdReportPhoto.class
 com\pune\crowdprediction\dto\PredictionResult.class
 com\pune\crowdprediction\model\TimeSlot.class
 com\pune\crowdprediction\repository\TouristPlaceRepository.class

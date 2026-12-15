@@ -331,9 +331,9 @@
 
                 <p class="text-sm" style="color: var(--ink-soft);" th:if="${report.comment != null}" th:text="${report.comment}"></p>
 
-                <div th:if="${report.photoUrl != null}" style="margin-top: 0.5rem;">
-                    <a th:href="${report.photoUrl}" target="_blank" rel="noopener">
-                        <img th:src="${report.photoUrl}" alt="Live crowd photo" class="report-photo-thumb">
+                <div th:if="${report.displayPhotoUrl != null}" style="margin-top: 0.5rem;">
+                    <a th:href="${report.displayPhotoUrl}" target="_blank" rel="noopener">
+                        <img th:src="${report.displayPhotoUrl}" alt="Live crowd photo" class="report-photo-thumb">
                     </a>
                 </div>
             </article>

@@ -19,6 +19,7 @@ public class WebConfig implements WebMvcConfigurer {
 
     @Override
     public void addResourceHandlers(ResourceHandlerRegistry registry) {
+        // New photos are stored in PostgreSQL (/reports/{id}/photo); keep disk fallback for legacy uploads.
         Path crowdReportsPath = Paths.get(uploadDir).toAbsolutePath().normalize();
         String locationUri = crowdReportsPath.toUri().toString();
         if (!locationUri.endsWith("/")) {
